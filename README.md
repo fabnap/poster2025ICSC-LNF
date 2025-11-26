@@ -2,4 +2,4 @@
 https://agenda.infn.it/event/48565/contributions/280984/
 ## instructions
 compile with
-`typst poster.typ`
+`typst compile poster.typ`

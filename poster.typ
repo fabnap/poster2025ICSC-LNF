@@ -22,9 +22,9 @@
         #grid(
           columns: 3,
           align: center,
-          image("logoUniPG.png", width: 60%),
-          image("logoINFN.png", width: 50%),
-          image("logoBoost.png", width: 55%)
+          image("logoUniPG.png", width: 50%),
+          image("logoINFN.png", width: 40%),
+          image("logoBoost.png", width: 45%)
         )
         #v(-1cm )
 
@@ -42,7 +42,7 @@
         #super("1") Università di Perugia, Dipartimento di Fisica e Geologia, Perugia, Italy
         #super("2") Istituto Nazionale di Fisica Nucleare (INFN), Sezione di Perugia, Perugia, Italy
     ],
-  background: box(image("pink-yellow.png", height: 14.5cm, width: 100%), inset: -3cm, outset: 0pt),
+  background: box(image("pink-yellow.png", height: 14cm, width: 100%), inset: -3cm, outset: 0pt),
   authors-size: 27pt,
   institutes-size: 19pt,
 )
@@ -119,7 +119,7 @@
         )  
   ]
   #pop.column-box(heading: "QCNN and results")[
-  We implement a Quantum Convolutional Neural Network (QCNN)@guan2021quantum using PennyLane to classify the polarization states of boosted $W$ bosons in VBS events. The QCNN architecture consists of convolutional layers, pooling layers, and fully connected layers, designed to capture the spatial hierarchies in the jet images.
+  We implement a Quantum Convolutional Neural Network (QCNN)@guan2021quantum using PennyLane @bergholm2018pennylane to classify the polarization states of boosted $W$ bosons in VBS events. The QCNN architecture consists of convolutional layers, pooling layers, and fully connected layers, designed to capture the spatial hierarchies in the jet images.
       #grid(
           columns: 2,
           image("QCNN.png", width: 100%),
