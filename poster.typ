@@ -12,6 +12,8 @@
 
 #pop.update-poster-layout(spacing: box-spacing, heading-size: 30pt)
 
+
+
 #pop.title-box(
     [
         #set text(fill: white)
@@ -46,6 +48,7 @@
   authors-size: 27pt,
   institutes-size: 19pt,
 )
+
 
 #columns(2,[
   #pop.column-box(heading: "Introduction")[
@@ -175,5 +178,11 @@
 
 )[
     #box(height: 2em)[#set text(size: 25pt, fill: white, weight: "bold")
-    #align(horizon)["ICSC and Spoke 2 - 40 months later" \@LNF, 10-11 Dec 2025          #h(17cm)       fabrizio.napolitano\@unipg.it]]
+    #align(horizon)["ICSC and Spoke 2 - 40 months later" \@LNF, 10-11 Dec 2025          #h(10cm)       fabrizio.napolitano\@unipg.it]]
 ]
+#place(
+  bottom + right,
+  dx: -15pt,
+  dy: -15pt,
+  image("qr_code_working.jpg", width: 3cm)
+)
