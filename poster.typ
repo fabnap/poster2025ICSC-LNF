@@ -20,20 +20,28 @@
         
         // #image("logoUniPG.png", width: 20%)
         // #image("logoINFN.png", width: 20%)
-        #v(-2cm )
+        #v(-1.5cm )
         #grid(
-          columns: 3,
+          columns: (2fr, 1fr, 1fr, 1fr),
           align: center,
-          image("logoUniPG.png", width: 50%),
-          image("logoINFN.png", width: 40%),
-          image("logoBoost.png", width: 45%)
+          [],
+          image("logoUniPG.png", width: 60%),
+          image("logoINFN.png", width: 50%),
+          image("logoBoost.png", width: 55%)
         )
         #v(-1cm )
-
-        Boosted Objects in Vector Boson Scattering: from classical to Quantum ML prospects
+        #grid(
+          columns: (2.5fr,5fr),
+          align: right,
+          [],
+          text(size: 50pt)[
+            Boosted Objects in Vector Boson Scattering: from classical to Quantum ML prospects
+          ],
+        )
+        // 
     ],
     authors: [
-        #v(-0.5cm)
+        #v(-3cm)
         #set text(fill: black)
         #underline[Fabrizio Napolitano]#super("1,2"),
         Valentina Mariani#super("1,2")
@@ -44,16 +52,25 @@
         #super("1") Università di Perugia, Dipartimento di Fisica e Geologia, Perugia, Italy
         #super("2") Istituto Nazionale di Fisica Nucleare (INFN), Sezione di Perugia, Perugia, Italy
     ],
-  background: box(image("pink-yellow.png", height: 14cm, width: 100%), inset: -3cm, outset: 0pt),
+  background: box(image("banner.png", height: 14cm, width: 100%), inset: -3cm, outset: 0cm),
   authors-size: 27pt,
   institutes-size: 19pt,
 )
 
 
+#place(
+  top+right,
+  dx: 0pt,
+  dy: 10cm,
+  // image("qr_code_working.jpg", width: 3cm)
+  text(size: 20pt,  rgb("#ffffff"))[
+    10-11/12/25 @ LNF, fabrizio.napolitano\@unipg.it
+  ]
+)
 #columns(2,[
   #pop.column-box(heading: "Introduction")[
-    Vector Boson Scattering (VBS) processes are key to probe the Electroweak Symmetry Breaking mechanism and search for New Physics at the LHC and future colliders. The experimental study of VBS is challenging due to its small cross section and complex final states. We present (quantum) ML approaches to polarization reconstuction of boosted objects in VBS. 
-    
+    // Vector Boson Scattering (VBS) processes are key to probe the Electroweak Symmetry Breaking mechanism and search for New Physics at the LHC and future colliders. The experimental study of VBS is challenging due to its small cross section and complex final states. We present (quantum) ML approaches to polarization reconstruction of boosted objects in VBS. 
+    Vector Boson Scattering (VBS) processes are key to probe the Electroweak Symmetry Breaking mechanism and search for New Physics at the LHC and future colliders. The experimental study of VBS is challenging due to the small cross section and complex final states, yet isolating the longitudinal polarization modes is essential as they are most sensitive to deviations from the Standard Model. We present (quantum) ML approaches to polarization reconstruction of boosted objects in VBS.
     // #image("xs_all_summary.pdf", width: 70%)
 
     #grid(
@@ -68,7 +85,7 @@
             ]
         )
     
-    The Large-R jets are reconstructed with the anti-$k_T$ algorithm with radius parameter $R=0.8$. Their substructure is the key to distinguish between different polarization states of the vector bosons. 
+    The large-R jets are reconstructed with the anti-$k_T$ algorithm with radius parameter $R=0.8$. Their substructure is the key to distinguish between different polarization states of the vector bosons. 
     // #image("polarization.png", width: 60%)
     #grid(
           columns: 2,
@@ -86,7 +103,7 @@
   ]
       // replacement of the faulty #pop.bibliography-box
 
-      #pop.column-box(
+  #pop.column-box(
       heading: [
         #text(
           fill: rgb("#dc005a"),
@@ -96,6 +113,8 @@
       ],
     )[
       #text(size: 0.55em)[
+        #set par(spacing: 0.5em)   // reduce paragraph spacing between bib entries
+
         #bibliography("bibliography.bib", title: none)
       ]
     ]
@@ -173,16 +192,22 @@
 
 #v(-1em)
 
-#pop.bottom-box(
-    heading-box-args: (inset: 1cm, fill: rgb("#dc005a")),
-
-)[
-    #box(height: 2em)[#set text(size: 25pt, fill: white, weight: "bold")
-    #align(horizon)["ICSC and Spoke 2 - 40 months later" \@LNF, 10-11 Dec 2025          #h(10cm)       fabrizio.napolitano\@unipg.it]]
-]
+// #pop.bottom-box(
+//     heading-box-args: (inset: 1cm, fill: rgb("#ffffff")),
+//     // logo: 
+//     // image("loghi.png", height: 1em),
+// )[
+//     #box(height: 2em)[#set text(size: 25pt, fill:  rgb("#dc005a"), weight: "bold")
+//     #align(horizon)["ICSC and Spoke 2 - 40 months later" \@LNF, 10-11/12/25          #h(10cm)  \     fabrizio.napolitano\@unipg.it]]
+// ]
+#line(
+  length: 55.5cm,
+  stroke: 1pt + rgb("#dc005a"),
+)
 #place(
-  bottom + right,
-  dx: -15pt,
-  dy: -15pt,
-  image("qr_code_working.jpg", width: 3cm)
+  bottom ,
+  dx: -60pt,
+  dy: 20pt,
+  // image("qr_code_working.jpg", width: 3cm)
+  image("loghi.png", width: 60cm, height: 3.4cm)
 )
